@@ -1,0 +1,14 @@
+database:
+  host: localhost
+  port: 5432
+  user: postgres
+  password: password
+  name: webservice_db
+
+cache:
+  redis_url: redis://localhost:6379
+
+server:
+  host: 0.0.0.0
+  port: 8080
+# Configuration

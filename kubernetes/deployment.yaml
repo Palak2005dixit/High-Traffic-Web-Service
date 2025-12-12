@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hightraffic-deployment
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: hightraffic
+  template:
+    metadata:
+      labels:
+        app: hightraffic
+    spec:
+      containers:
+      - name: hightraffic-container
+        image: hightraffic:latest
+        ports:
+        - containerPort: 8080
+# Kubernetes deployment
